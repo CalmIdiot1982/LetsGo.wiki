@@ -8,7 +8,9 @@ steps to install prometheus on mac
 4. Sudo launchctl list | grep com.prometheus.node_exporter
 5. Curl http://localhost:9100/metrics
 ``
-
+find network port status
+* netstat -an -f inet -p tcp | grep '8500'
+ 
 System wide
 * /etc/environment List of unique assignments, allows references. Perfect for adding system-wide directories like /usr/local/something/bin to PATH variable or defining JAVA_HOME. Used by PAM and SystemD.
 * /etc/environment.d/*.conf List of unique assignments, allows references. Perfect for adding system-wide directories like /usr/local/something/bin to PATH variable or defining JAVA_HOME. The configuration can be split into multiple files, usually one per each tool (Java, Go, NodeJS). Used by SystemD that by design do not pass those values to user login shells.
