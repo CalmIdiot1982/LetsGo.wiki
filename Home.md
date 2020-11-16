@@ -8,6 +8,7 @@ steps to install prometheus on mac
 4. Sudo launchctl list | grep com.prometheus.node_exporter
 5. Curl http://localhost:9100/metrics
 ``
+
 find network port status
 * netstat -an -f inet -p tcp | grep '8500'
  
